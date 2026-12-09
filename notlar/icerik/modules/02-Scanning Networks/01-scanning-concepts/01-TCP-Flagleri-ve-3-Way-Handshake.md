@@ -122,7 +122,3 @@ tcp.flags == 0x029                           # Xmas (FIN+PSH+URG)
 - UDP'de kapalı port **ICMP Port Unreachable** döner. Cevap gelmemesi belirsizdir.
 
 ---
-
-Devamı:
-- [Network Scanning Nedir](00-Nedir.md)
-- [Tarama Araçları](02-Tarama-Araclari.md)
