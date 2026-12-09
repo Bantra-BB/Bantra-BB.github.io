@@ -1,6 +1,6 @@
 # IDLE / IPID Scan
 
-IDLE scan, hedefe **kendi IP adresinden tek bir paket bile göndermeden** port taraması yapmayı sağlayan tekniktir. Tarama, ağda boşta duran üçüncü bir host (**zombie**) üzerinden yürütülür ve hedefin loglarında saldırganın değil, zombie'nin IP adresi görünür. CEH'teki en gizli tarama tekniği budur.
+IDLE scan, hedefe **kendi IP adresinden tek bir paket bile göndermeden** port taraması yapmayı sağlayan tekniktir. Tarama, ağda boşta duran üçüncü bir host (**zombie**) üzerinden yürütülür ve hedefin loglarında saldırganın değil, zombie'nin IP adresi görünür.
 
 ---
 
