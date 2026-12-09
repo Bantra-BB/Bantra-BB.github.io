@@ -74,7 +74,3 @@ Bu kural, aynı kaynaktan 10 saniye içinde 20'den fazla Echo Request geldiğind
 - ICMP isteklerini perimeter'da engelle ama ICMP'yi tamamen kapatma. **Stateful firewall** kullan, kapalı portlarda **drop** et, directed broadcast'i kapat, ağı segmentlere böl.
 
 ---
-
-Devamı:
-- [Host Discovery Nedir](00-Nedir.md)
-- [IP Protocol Ping Scan](05-IP-Protocol-Ping-Scan.md)
