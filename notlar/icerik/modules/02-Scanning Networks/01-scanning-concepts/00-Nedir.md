@@ -50,8 +50,6 @@ Modül boyunca izlenecek scanning akışı da kendi içinde adımlara bölünür
 4. **IDS/firewall atlatma:** Filtreli ortamlarda tespit edilmeden tarama yap (fragmentation, decoy, spoofing vb.).
 5. **Savunma:** Her adımın nasıl tespit edileceği ve engelleneceği.
 
-> **Not:** CEH'in eski sürümlerinde "ağ diyagramı çizme" de ayrı bir adımdı. Bugün bu iş çoğunlukla tarama araçlarının topoloji çıktıları (Zenmap topology, Network Topology Mapper vb.) üzerinden yapılır.
-
 ---
 
 ## Scanning neden "gürültülüdür"?
