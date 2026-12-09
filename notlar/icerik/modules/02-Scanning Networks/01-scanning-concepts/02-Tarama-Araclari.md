@@ -1,7 +1,6 @@
 # Tarama Araçları
 
-Scanning aşamasında kullanılan araçlar iki ana gruba ayrılır: hazır tarama tekniklerini tek komutla uygulayan **tarayıcılar** (Nmap, Masscan, Angry IP Scanner) ve paketleri flag flag elle oluşturmayı sağlayan **packet crafting** araçları (hping3). CEH sınavında en çok Nmap ve hping3 komutları sorulur; diğer araçlar daha çok adıyla ve ne işe yaradığıyla bilinmelidir.
-
+Scanning aşamasında kullanılan araçlar iki ana gruba ayrılır: hazır tarama tekniklerini tek komutla uygulayan **tarayıcılar** (Nmap, Masscan, Angry IP Scanner) ve paketleri flag flag elle oluşturmayı sağlayan **packet crafting** araçları (hping3).
 Bu notta araçların genel mantığı var. Her tekniğin komutları ilgili konu notunda, toplu komut listesi ise `cheatsheets/nmap.md` içinde.
 
 ---
