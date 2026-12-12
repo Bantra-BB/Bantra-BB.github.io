@@ -30,24 +30,6 @@ TCP window size, alıcının onay (ACK) göndermeden kabul edebileceği veri mik
 
 ---
 
-## CEH tablosu
-
-CEH'in OS tespiti için verdiği referans değerler:
-
-| İşletim Sistemi | TTL | TCP Window Size |
-|-----------------|-----|-----------------|
-| Linux | 64 | 5840 |
-| FreeBSD | 64 | 65535 |
-| OpenBSD | 255 | 16384 |
-| Windows | 128 | 65,535 byte – 1 GB |
-| Cisco Router | 255 | 4128 |
-| Solaris | 255 | 8760 |
-| AIX | 255 | 16384 |
-
-> **Not:** Bu değerler sürüme ve yapılandırmaya göre değişebilir. Örneğin modern Linux çekirdekleri 5840 yerine 29200 veya 64240 gibi değerler kullanır. TTL tek başına güçlü bir ipucudur. Window değeri ise destekleyici bilgi olarak kullanılmalıdır. Kesin sonuç için Nmap gibi çok sayıda parametreyi birlikte değerlendiren araçlar gerekir.
-
----
-
 ## Wireshark ile analiz
 
 Hedefe bir bağlantı başlatılır (ör. `nc -nv 10.10.10.10 80` veya bir tarayıcıdan sayfa açmak) ve hedeften gelen **SYN/ACK** paketi incelenir:
