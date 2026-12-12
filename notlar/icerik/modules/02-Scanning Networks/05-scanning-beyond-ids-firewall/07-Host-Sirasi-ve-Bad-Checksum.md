@@ -1,6 +1,6 @@
 # Host Sırası ve Bad Checksum
 
-Bu notta iki küçük ama sınavda adı geçen atlatma seçeneği var: taranacak hostların **sırasını rastgeleleştirmek** ve kasıtlı olarak **hatalı checksum** göndermek. İkisi de ana teknikler kadar güçlü değildir ama IDS/firewall davranışını anlamak ve tespiti zorlaştırmak için kullanılır.
+Taranacak hostların **sırasını rastgeleleştirmek** ve kasıtlı olarak **hatalı checksum** göndermek. İkisi de ana teknikler kadar güçlü değildir ama IDS/firewall davranışını anlamak ve tespiti zorlaştırmak için kullanılır.
 
 ---
 
