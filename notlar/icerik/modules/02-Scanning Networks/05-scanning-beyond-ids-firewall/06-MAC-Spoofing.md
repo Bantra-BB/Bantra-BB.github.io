@@ -36,4 +36,3 @@ sudo ip link set eth0 up
 - **Dynamic ARP Inspection (DAI)** ve switch **port security:** Bir porta bağlı MAC sayısını sınırlar ve MAC-IP eşleşmelerini doğrular.
 - **802.1X** ile port tabanlı kimlik doğrulama: MAC filtrelemeye göre çok daha güçlüdür; MAC taklidi tek başına yetmez.
 - **arpwatch / IDS:** Aynı MAC'in farklı portlarda görünmesi veya bilinen bir MAC'in beklenmedik yerde belirmesi alarm üretir.
-- MAC filtering'e tek savunma olarak güvenme; kolay atlatılır.
