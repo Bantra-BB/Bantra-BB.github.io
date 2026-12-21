@@ -1,7 +1,6 @@
 # nbtstat ve net Komutları
 
-NetBIOS enumeration için ek bir araç kurmaya gerek yoktur: Windows'un kendi komut satırı araçları **`nbtstat`** ve **`net`** bu işin temelini oluşturur. CEH sınavında bu komutların parametreleri, özellikle `nbtstat`'ın büyük/küçük harfe duyarlı bayrakları sıkça sorulur.
-
+NetBIOS enumeration için ek bir araç kurmaya gerek yoktur: Windows'un kendi komut satırı araçları **`nbtstat`** ve **`net`** bu işin temelini oluşturur.
 ---
 
 ## nbtstat
@@ -130,8 +129,3 @@ net accounts /domain                      # parola ve lockout politikası
 - `net user`, `net group`, `net accounts` ile domain kullanıcıları, grupları ve parola politikası çekilir.
 
 ---
-
-Devamı:
-- [NetBIOS Enumeration Nedir](00-Nedir.md)
-- [NetBIOS Enumeration Araçları](02-NetBIOS-Enumeration-Araclari.md)
-- [Tespit ve Savunma](03-Tespit-ve-Savunma.md)
