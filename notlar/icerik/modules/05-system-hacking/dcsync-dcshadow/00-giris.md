@@ -1,3 +1,0 @@
-# DCSync & DCShadow
-
-> *(taslak - doldurulacak)*

@@ -1,3 +1,0 @@
-# Steganografi
-
-> *(taslak - doldurulacak)*
