@@ -1,8 +1,5 @@
 # Microsoft Authentication (SAM / NTLM / Kerberos)
 
-> **Durum:** ✅ İşlendi  ·  **Kaynak:** CEH v13 Module 06 (s. 5–11)
-> **Kapsam:** Windows'un üç kimlik doğrulama mekanizması — sonraki tüm parola/kimlik saldırılarının temeli
-
 ---
 
 Bir kullanıcı Windows'a giriş yaptığında kimlik doğrulama bir dizi adımla yapılır. Windows üç mekanizma kullanır: parolaların saklandığı **SAM veritabanı**, eski ama hâlâ karşılaşılan **NTLM** protokolü ve modern, varsayılan **Kerberos** protokolü. Bu üçünü anlamak, modülün ilerleyen kısmındaki tüm parola/kimlik saldırılarının (Pass-the-Hash, NTLM relay, Kerberoasting, AS-REP Roasting) ön şartıdır.
