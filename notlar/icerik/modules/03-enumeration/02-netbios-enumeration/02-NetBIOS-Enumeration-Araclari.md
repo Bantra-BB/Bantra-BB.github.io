@@ -1,6 +1,6 @@
 # NetBIOS Enumeration Araçları
 
-`nbtstat` tek bir makineyi sorgular. Bir subnet'in tamamını taramak, sonuçları tablo halinde görmek veya kullanıcı hesaplarını uzaktan listelemek için ek araçlar kullanılır. Bu notta CEH'te adı geçen ve lab'da kullanılan araçlar var.
+`nbtstat` tek bir makineyi sorgular. Bir subnet'in tamamını taramak, sonuçları tablo halinde görmek veya kullanıcı hesaplarını uzaktan listelemek için ek araçlar kullanılır.
 
 ---
 
@@ -10,7 +10,7 @@ Nmap'in `nbstat` scripti hedefin NetBIOS adını, oturum açmış kullanıcıyı
 
 ```bash
 sudo nmap -sU -p 137 --script nbstat.nse 10.10.10.10
-sudo nmap -sV -v --script nbstat.nse 10.10.10.10          # CEH lab'ındaki kullanım
+sudo nmap -sV -v --script nbstat.nse 10.10.10.10
 sudo nmap -sU -p 137 --script nbstat.nse --script-args nbstat.verbose 10.10.10.10   # tüm isim tablosu
 ```
 
@@ -107,7 +107,7 @@ psgetsid \\HOST01 Administrator                       # kullanıcının SID'i
 
 ## Lab'da dene
 
-Windows hedefli bir lab'da (RedOps ortamı veya TryHackMe/HTB Windows makineleri) şu sırayı izle:
+Windows hedefli bir lab'da şu sırayı izle:
 
 1. `nbtscan 10.10.10.0/24` ile subnet'teki NetBIOS makinelerini bul.
 2. `<server>` işaretli hostları `nmap --script nbstat.nse` ile detaylandır.
@@ -126,8 +126,3 @@ Windows hedefli bir lab'da (RedOps ortamı veya TryHackMe/HTB Windows makineleri
 - **PsTools** (özellikle PsLoggedOn, PsInfo, PsGetSid) ile uzak makinedeki kullanıcı ve sistem bilgisi çekilir.
 
 ---
-
-Devamı:
-- [NetBIOS Enumeration Nedir](00-Nedir.md)
-- [nbtstat ve net Komutları](01-nbtstat-ve-net-Komutlari.md)
-- [Tespit ve Savunma](03-Tespit-ve-Savunma.md)
