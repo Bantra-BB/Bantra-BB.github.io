@@ -1,9 +1,5 @@
 # Enumeration Teknikleri
 
-CEH, enumeration'ı protokollere göre ayırmadan önce genel teknikleri altı başlıkta toplar. Bu teknikler belirli bir araca bağlı değildir; her biri "hedeften bilgi koparmanın" farklı bir yoludur ve ilerleyen konularda protokol bazında tekrar karşına çıkar.
-
----
-
 ## 1. E-posta adreslerinden kullanıcı adı çıkarma
 
 Kurumların e-posta adresleri çoğu zaman `kullaniciadi@domain.com` formatındadır ve `@` işaretinden önceki kısım genellikle Active Directory kullanıcı adıyla aynıdır.
@@ -85,12 +81,8 @@ Detayı SNMP enumeration konusunda.
 
 ## Özet
 
-- CEH'in altı genel enumeration tekniği: **e-postadan kullanıcı adı, default parolalar, AD brute force, DNS zone transfer, Windows grupları, SNMP ile kullanıcı adı**.
+- Genel enumeration teknikleri: **e-postadan kullanıcı adı, default parolalar, AD brute force, DNS zone transfer, Windows grupları, SNMP ile kullanıcı adı**.
 - Hepsinin ortak amacı **geçerli kullanıcı adlarına** ve **iç ağ yapısına** ulaşmaktır.
 - Brute force hesap kilitlemeye yol açar; lockout politikası öğrenilmeden denenmemelidir.
 
 ---
-
-Devamı:
-- [Enumeration Nedir](00-Nedir.md)
-- [Servisler ve Portlar](02-Servisler-ve-Portlar.md)
