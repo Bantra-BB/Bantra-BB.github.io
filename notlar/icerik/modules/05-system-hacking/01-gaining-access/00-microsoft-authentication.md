@@ -1,7 +1,5 @@
 # Microsoft Authentication (SAM / NTLM / Kerberos)
 
----
-
 Bir kullanıcı Windows'a giriş yaptığında kimlik doğrulama bir dizi adımla yapılır. Windows üç mekanizma kullanır: parolaların saklandığı **SAM veritabanı**, eski ama hâlâ karşılaşılan **NTLM** protokolü ve modern, varsayılan **Kerberos** protokolü. Bu üçünü anlamak, modülün ilerleyen kısmındaki tüm parola/kimlik saldırılarının (Pass-the-Hash, NTLM relay, Kerberoasting, AS-REP Roasting) ön şartıdır.
 
 ## 1) SAM — Security Accounts Manager Database
