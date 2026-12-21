@@ -62,9 +62,6 @@ Saldırgan açısından en kritik satırlar:
 - **`<1B>`** veya **`<1C>`** görünüyorsa makine bir **domain controller**'dır.
 - **`<03>`** kaydında hostname dışında bir ad varsa bu, makinede oturum açmış **kullanıcının adı** olabilir.
 
-> **Sınav notu:** CEH'te en sık sorulan suffix'ler `<00>` (hostname/domain), `<03>` (messenger), `<20>` (server servisi) ve `<1B>` (domain master browser, PDC) değerleridir.
-
----
 
 ## Null session
 
@@ -97,8 +94,3 @@ Eski Windows sürümlerinde (NT, 2000, XP/2003 varsayılan ayarları) bu oturuml
 - **Null session** (`IPC$`'ye anonim oturum) açılabiliyorsa kullanıcılar, gruplar ve paylaşımlar çekilebilir.
 
 ---
-
-Devamı:
-- [nbtstat ve net Komutları](01-nbtstat-ve-net-Komutlari.md)
-- [NetBIOS Enumeration Araçları](02-NetBIOS-Enumeration-Araclari.md)
-- [Tespit ve Savunma](03-Tespit-ve-Savunma.md)
