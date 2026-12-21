@@ -1,6 +1,6 @@
 # Enumeration için Servisler ve Portlar
 
-Enumeration'ın girdisi, scanning aşamasında bulunan açık portlardır. Hangi portun hangi servise ait olduğunu ve o servisten ne tür bilgi çıkarılabileceğini bilmek, hangi enumeration tekniğinin uygulanacağını belirler. CEH sınavında bu tablo doğrudan soru olarak gelir ("X portu hangi servise aittir", "zone transfer hangi portu kullanır" gibi), bu yüzden ezberlenmesi gereken notlardan biridir.
+Enumeration'ın girdisi, scanning aşamasında bulunan açık portlardır. Hangi portun hangi servise ait olduğunu ve o servisten ne tür bilgi çıkarılabileceğini bilmek, hangi enumeration tekniğinin uygulanacağını belirler.
 
 ---
 
@@ -68,7 +68,3 @@ sudo nmap -sS -sU -sV -p T:21,22,25,53,135,139,179,389,445,2049,3268,5060,U:53,6
 - DNS sorguları UDP 53, **zone transfer TCP 53**.
 
 ---
-
-Devamı:
-- [Enumeration Nedir](00-Nedir.md)
-- [Enumeration Teknikleri](01-Enumeration-Teknikleri.md)
